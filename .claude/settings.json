@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(cd \"d:\\\\lestat\" && rm -f retrans_*.srt && echo \"Cleaned up retrans temp files\")"
+    ],
+    "additionalDirectories": [
+      "D:\\lestat"
+    ]
+  }
+}
